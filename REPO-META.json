@@ -1,0 +1,20 @@
+{
+  "repo_name": "ai-coding-tools-compare-cn",
+  "visibility": "public",
+  "description": "比较 Grok Build（原 Cursor）、Claude Code、OpenAI Codex 与 Devin Desktop（原 Windsurf）的使用方式、订阅额度与成本估算",
+  "homepage": "https://chathds.com/tools/",
+  "topics": [
+    "grok-build",
+    "cursor",
+    "claude-code",
+    "codex",
+    "devin-desktop",
+    "windsurf",
+    "ai-coding",
+    "developer-tools",
+    "comparison",
+    "chinese"
+  ],
+  "default_branch": "main",
+  "license": "MIT"
+}
