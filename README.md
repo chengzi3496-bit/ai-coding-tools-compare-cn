@@ -87,6 +87,14 @@ flowchart TD
 - [按月付单价估算四类订阅预算](docs/cost-scenarios-2026.md)
 - [三种待验证的工作流示例](docs/workflow-combinations.md)
 
-[工具箱](https://chathds.com/tools/)中的[成本计算器](https://chathds.com/tools/cost-calculator)需切换到“多平台订阅总账”。Cursor Pro、Claude Max 20x 等旧标签和回本线模型预设可能过时，先核价，无法修改的项目另算。[报错速查器](https://chathds.com/tools/error-checker)和[账号自检表](https://chathds.com/tools/anti-ban-checklist)只供排查。85 分是商店建议，不能保证账号状态或替代官方资格判断。
+### 免费在线工具（零登录，浏览器本地运行，不上传数据）
+
+- [免费 AI 开发者实用工具箱总览](https://chathds.com/tools/?ref=gh-ai-coding-compare)
+- [Token 实时字数与算费器](https://chathds.com/tools/token-counter?ref=gh-ai-coding-compare)：基于 MIT `gpt-tokenizer` 在浏览器本地计算 Token 数与各模型调用费用，文本不离开本机。
+- [Claude / ChatGPT 网络环境与防封风险自检器](https://chathds.com/tools/env-check?ref=gh-ai-coding-compare)：3 秒 5 项并发体检（出口、时区、语言一致性），不记录原始 IP。
+- [四大 AI 厂商实时状态监控面板](https://chathds.com/status/?ref=gh-ai-coding-compare)：OpenAI / Anthropic / Gemini / Cursor 实时状态与延迟。
+- [30 项报错急救索引](https://chathds.com/fix/?ref=gh-ai-coding-compare)
+
+[工具箱](https://chathds.com/tools/?ref=gh-ai-coding-compare)中的[成本计算器](https://chathds.com/tools/cost-calculator?ref=gh-ai-coding-compare)需切换到"多平台订阅总账"。Cursor Pro、Claude Max 20x 等旧标签和回本线模型预设可能过时，先核价，无法修改的项目另算。[报错速查器](https://chathds.com/tools/error-checker?ref=gh-ai-coding-compare)和[账号自检表](https://chathds.com/tools/anti-ban-checklist?ref=gh-ai-coding-compare)只供排查。85 分是商店建议，不能保证账号状态或替代官方资格判断。
 
 [橙子杂货铺](https://chathds.com/) · [MIT 许可证](LICENSE)
